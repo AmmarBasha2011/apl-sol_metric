@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة sol_metric للغة APL
 
 مكتبة sol_metric للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sol_metric`.
